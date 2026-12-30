@@ -1,0 +1,4 @@
+*.onnx binary -delta
+*.zip binary -delta
+SHA256SUMS text eol=lf
+NOTICE.md -text
